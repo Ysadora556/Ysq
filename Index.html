@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IPQ: Biomechanics and Golf Swing</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family:'Poppins', sans-serif;
+    }
+
+    body{
+        background: linear-gradient(135deg, #e0f7ff, #f5fbff);
+        color:#1f2937;
+        overflow-x:hidden;
+    }
+
+    /* decorative floating blobs */
+    .blob{
+        position:fixed;
+        width:300px;
+        height:300px;
+        border-radius:50%;
+        filter: blur(80px);
+        opacity:0.35;
+        z-index:0;
+        animation: float 10s ease-in-out infinite;
+    }
+
+    .blob.one{
+        background:#7dd3fc;
+        top:-80px;
+        left:-80px;
+    }
+
+    .blob.two{
+        background:#a5b4fc;
+        bottom:-100px;
+        right:-100px;
+        animation-duration:12s;
+    }
+
+    .blob.three{
+        background:#bae6fd;
+        top:40%;
+        left:70%;
+        animation-duration:14s;
+    }
+
+    @keyframes float{
+        0%,100%{ transform: translateY(0px); }
+        50%{ transform: translateY(-30px); }
+    }
+
+    header{
+        position:relative;
+        z-index:2;
+        text-align:center;
+        padding:80px 20px 60px;
+        background: linear-gradient(135deg, #bfe9ff, #dff6ff, #ffffff);
+        border-bottom:1px solid #cfefff;
+    }
+
+    header h1{
+        font-size:2.2rem;
+        font-weight:600;
+        max-width:900px;
+        margin:auto;
+        background: linear-gradient(90deg,#38bdf8,#60a5fa);
+        -webkit-background-clip:text;
+        -webkit-text-fill-color:transparent;
+    }
+
+    header p{
+        margin-top:12px;
+        color:#4b5563;
+        font-size:1rem;
+    }
+
+    .container{
+        position:relative;
+        z-index:2;
+        max-width:950px;
+        margin:auto;
+        padding:40px 20px;
+    }
+
+    .card{
+        background: rgba(255,255,255,0.85);
+        border:1px solid #cfefff;
+        border-radius:18px;
+        padding:22px;
+        margin-bottom:22px;
+        box-shadow:0 10px 25px rgba(0,0,0,0.08);
+        backdrop-filter: blur(10px);
+        transition:0.3s ease;
+        position:relative;
+        overflow:hidden;
+    }
+
+    /* subtle sparkle decoration */
+    .card::before{
+        content:"";
+        position:absolute;
+        width:120px;
+        height:120px;
+        background: radial-gradient(circle, rgba(125,211,252,0.25), transparent);
+        top:-40px;
+        right:-40px;
+        border-radius:50%;
+    }
+
+    .card:hover{
+        transform: translateY(-4px);
+        border:1px solid #7dd3fc;
+    }
+
+    h2{
+        color:#38bdf8;
+        margin-bottom:10px;
+        font-size:1.3rem;
+    }
+
+    p, li{
+        color:#374151;
+        font-size:0.95rem;
+        line-height:1.6;
+    }
+
+    ul{
+        padding-left:18px;
+    }
+
+    img{
+        width:100%;
+        border-radius:14px;
+        margin-top:12px;
+        margin-bottom:12px;
+        border:1px solid #cfefff;
+        box-shadow:0 8px 18px rgba(0,0,0,0.08);
+    }
+
+    footer{
+        text-align:center;
+        padding:30px;
+        color:#4b5563;
+        border-top:1px solid #cfefff;
+        margin-top:20px;
+        font-size:0.9rem;
+        background:#f5fbff;
+        position:relative;
+        z-index:2;
+    }
+
+</style>
+</head>
+
+<body>
+
+<!-- decorative background blobs -->
+<div class="blob one"></div>
+<div class="blob two"></div>
+<div class="blob three"></div>
+
+<header>
+    <h1>How Does Biomechanics Help a Golf Swing?</h1>
+    <p>Independent Project Qualification (IPQ)</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Research Question</h2>
+        <p>How does understanding body movement improve the efficiency and power of a golf swing?</p>
+    </div>
+
+    <div class="card">
+        <h2>Introduction</h2>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/7f/Golf_field_green.jpg" alt="Golf course">
+        <p>
+            Biomechanics is the study of how the human body moves. In golf, it helps explain how players can improve power, accuracy, and control by using their body more efficiently.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Key Biomechanical Ideas</h2>
+        <ul>
+            <li><strong>Body rotation:</strong> Creates power through hips and shoulders.</li>
+            <li><strong>Balance:</strong> Helps maintain control during the swing.</li>
+            <li><strong>Timing:</strong> Ensures movements happen in the correct order.</li>
+            <li><strong>Energy transfer:</strong> Moves power from legs to club.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Golf Swing Phases</h2>
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Golf_swing_backswing.png" alt="Backswing">
+        <p><strong>Backswing:</strong> Energy is stored as the body rotates.</p>
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Golf_swing_downswing.png" alt="Downswing">
+        <p><strong>Downswing:</strong> Energy is released through the body into the ball.</p>
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Golf_swing_follow_through.png" alt="Follow through">
+        <p><strong>Follow-through:</strong> The body slows down and stays balanced.</p>
+    </div>
+
+    <div class="card">
+        <h2>Why It Helps</h2>
+        <ul>
+            <li>Improves distance</li>
+            <li>Increases accuracy</li>
+            <li>Reduces injury risk</li>
+            <li>Makes swings more consistent</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Conclusion</h2>
+        <p>
+            Biomechanics helps golfers improve their performance by showing the most efficient way to move their body during a swing.
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    IPQ Project | Biomechanics in Sport
+</footer>
+
+</body>
+</html>
